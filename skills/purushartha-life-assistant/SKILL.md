@@ -141,6 +141,9 @@ Return only Markdown, with sections in this order. Omit empty sections.
 ## Later
 - [ ] Read one chapter, no phone — moksha (practice, not a result)
 
+## Notes
+- Worried about money again.
+
 ## Questions
 - Is “finish invoice” due today, or should it move to Later?
 
@@ -151,7 +154,7 @@ Return only Markdown, with sections in this order. Omit empty sections.
 - Task format: `- [ ] Action — primary aim`, plus an optional one-line reason for Main missions.
 - Use ASCII aim labels in task lines: `dharma`, `artha`, `kama`, `moksha`.
 - Notes are optional; do not reproduce the dump.
-- Omit Questions and Conflicts when empty.
+- Omit empty sections, including Notes, Questions and Conflicts.
 - No preamble before `# Today`. Do not wrap the whole answer in a code fence unless the user asks for a file block.
 - If any quality check below fails, fix the output before returning it.
 
