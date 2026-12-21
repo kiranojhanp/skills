@@ -149,6 +149,12 @@ Location: `skills/prompt-card/`
 
 Builds a brief, interactive prompt card that teaches readers one fill-in prompt. Each numbered, color-coded slot shows a "why it matters" note on hover, and an "Interacts with" section names the skill or `AGENTS.md` instructions the prompt relies on. It ships as a standalone HTML page or as an inline Obsidian snippet with companion CSS. Use when you want to show readers the prompt you use for a skill or workflow, for example at the end of a blog post section.
 
+### purushartha-life-assistant
+
+Location: `skills/purushartha-life-assistant/`
+
+Turns a messy daily brain dump into a short, ordered Markdown task list sorted by the four puruṣārthas: dharma, artha, kama and moksha. Includes a `GOALS.md` template, assistant prompt, priority rules, source reference, evaluation cases and trigger tests. Use when asking an AI assistant to triage a brain dump, assign puruṣārtha labels, validate `GOALS.md`, or review priorities.
+
 ### obsidian-landing-page
 
 Location: `skills/obsidian-landing-page/`
