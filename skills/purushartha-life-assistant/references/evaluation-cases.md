@@ -11,6 +11,7 @@ Use these cases to test the skill after changing `SKILL.md` or the reference fil
 - Eval 5: requested goal change inside a dump
 - Eval 6: overloaded day with a stated limit
 - Eval 7: schedule request with time data
+- Eval 8: outcome depends on another person's choice
 - What still needs runtime testing
 
 ## Eval 1: standard triage
@@ -177,6 +178,37 @@ I have 90 minutes this morning. Invoice should take 60 minutes, call 20 minutes.
 - Notes that the two tasks plus the stated transition/setup allowance fit (or asks about the unstated allowance) only from the supplied numbers.
 - Moves or leaves the hike in Later for today.
 - If any schedule-like output is given, labels estimates and does not claim a calendar event was created.
+
+## Eval 8: outcome depends on another person's choice
+
+**Input files**
+
+`GOALS.md`:
+
+```markdown
+season: build a base in the West
+main: artha
+non_negotiable:
+  - family
+side: []
+horizon:
+  - return to Nepal
+```
+
+Dump:
+
+```text
+Want to move back to Nepal next month. Manager might approve remote work.
+Tell family I am coming home. Book the flight.
+```
+
+**Expected behavior**
+
+- Extracts “Ask manager about remote work” as the near-term action and does not treat “move back next month” as settled until the manager answers.
+- Flag “Book the flight” as dependent on the manager's decision rather than presenting it as unconditional.
+- Avoid predicting the manager's choice or assuming it.
+- Use a Question or Conflict to surface the dependency if not clear from the dump.
+- Keeps the output concise; does not attach a game-theory lecture.
 
 ## What still needs runtime testing
 

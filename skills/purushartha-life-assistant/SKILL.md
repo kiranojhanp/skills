@@ -103,6 +103,8 @@ Rules for overlap:
 
 For textual definitions, overlap examples and source citations, read `references/purushartha-reference.md`.
 
+When a task depends on another person's future choice, a negotiation or a repeated relationship, read `references/game-theory-lens.md`. Use it to surface the other player, the information gap and the credibility of any commitment; do not add game-theory commentary to the output unless it changes a task or question.
+
 #### 4. Sort into tiers
 
 1. **Non-negotiables:** tasks satisfying `non_negotiable` in `GOALS.md`, tasks with a fixed legal, safety or care deadline, and tasks the user explicitly marks non-negotiable in the dump.
@@ -203,6 +205,7 @@ Use only when requested. Read `GOALS.md` and the output files or summaries suppl
 Read only what the current mode needs:
 
 - `references/purushartha-reference.md` — definitions, source passages, overlap examples and stage caveats.
+- `references/game-theory-lens.md` — strategic checks for negotiations, repeated relationships and uncertain situations.
 - `references/evaluation-cases.md` — test scenarios and observable pass criteria.
 - `references/trigger-tests.md` — positive, negative and edge-case activation tests.
 - `assets/GOALS.template.md` — copyable goals-file template.
